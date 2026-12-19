@@ -1,0 +1,11 @@
+# Copy to .dev.vars for `npm run dev`. .dev.vars is git-ignored.
+
+# Free key from https://aistudio.google.com/apikey
+GEMINI_API_KEY=your-gemini-api-key
+
+# Skips the Cloudflare Access check. Only ever works on localhost.
+DEV_BYPASS_AUTH=true
+
+# Only needed to test the real Access login locally:
+# ACCESS_TEAM_DOMAIN=https://your-team.cloudflareaccess.com
+# ACCESS_AUD=your-access-application-aud-tag
