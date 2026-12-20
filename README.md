@@ -4,6 +4,12 @@ Snap a restaurant receipt, share one link, and everyone ticks what they had — 
 
 Runs entirely on Cloudflare's free tier, with Google Gemini reading the receipts.
 
+### Watch the 30-second promo
+
+<a href="docs/promo.mp4"><img src="docs/promo-cover.jpg" width="270" alt="split. promo video: friends tick what they had, live"></a>
+
+<sub>Click the picture to play the video.</sub>
+
 <p>
   <img src="docs/screenshots/friend-pick.png" width="200" alt="Friend picks their name">
   <img src="docs/screenshots/friend-tick.png" width="200" alt="Friend ticks what they had">
